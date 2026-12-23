@@ -1,7 +1,7 @@
 {
- "key": "4a8fd653",
+ "key": "98edc79d",
  "stars": 2,
- "contributions": 168,
+ "contributions": 173,
  "repos": 8,
  "followers": 2,
  "languages": [
@@ -11,7 +11,7 @@
   ],
   [
    "Lua",
-   2047331
+   2062485
   ],
   [
    "CSS",
@@ -22,16 +22,16 @@
    837437
   ],
   [
+   "Python",
+   255495
+  ],
+  [
    "Swift",
    127944
   ],
   [
    "Java",
    83183
-  ],
-  [
-   "Python",
-   58669
   ]
  ],
  "days": [
@@ -121,19 +121,23 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 2,
-  "longest": 2
+  "current": 4,
+  "longest": 4
  },
  "pins": [],
  "all": [
