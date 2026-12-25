@@ -1,5 +1,5 @@
 {
- "key": "c212f730",
+ "key": "434caf35",
  "stars": 2,
  "contributions": 181,
  "repos": 8,
@@ -133,14 +133,18 @@
    {
     "c": 0,
     "day": 24,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 25,
     "today": true
    },
-   null,
    null
   ]
  ],
  "streak": {
-  "current": 4,
+  "current": 0,
   "longest": 4
  },
  "pins": [],
